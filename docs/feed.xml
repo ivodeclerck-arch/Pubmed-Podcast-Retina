@@ -12,6 +12,15 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:image href="https://ivodeclerck-arch.github.io/Pubmed-Podcast-Retina/cover.jpg"/>
     <item>
+      <title>Week of November 30, 2026</title>
+      <description>Weekly PubMed update for November 30, 2026.</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0100</pubDate>
+      <enclosure url="https://ivodeclerck-arch.github.io/Pubmed-Podcast-Retina/episodes/2026-11-30.mp3" length="1479146" type="audio/mpeg"/>
+      <guid isPermaLink="true">https://ivodeclerck-arch.github.io/Pubmed-Podcast-Retina/episodes/2026-11-30.mp3</guid>
+      <itunes:duration>245</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>Week of November 23, 2026</title>
       <description>Weekly PubMed update for November 23, 2026.</description>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0100</pubDate>
@@ -108,15 +117,6 @@
       <enclosure url="https://ivodeclerck-arch.github.io/Pubmed-Podcast-Retina/episodes/2026-08-17.mp3" length="1306079" type="audio/mpeg"/>
       <guid isPermaLink="true">https://ivodeclerck-arch.github.io/Pubmed-Podcast-Retina/episodes/2026-08-17.mp3</guid>
       <itunes:duration>216</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Week of August 10, 2026</title>
-      <description>Weekly PubMed update for August 10, 2026.</description>
-      <pubDate>Mon, 10 Aug 2026 00:00:00 +0200</pubDate>
-      <enclosure url="https://ivodeclerck-arch.github.io/Pubmed-Podcast-Retina/episodes/2026-08-10.mp3" length="2452313" type="audio/mpeg"/>
-      <guid isPermaLink="true">https://ivodeclerck-arch.github.io/Pubmed-Podcast-Retina/episodes/2026-08-10.mp3</guid>
-      <itunes:duration>407</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
